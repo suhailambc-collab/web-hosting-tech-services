@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BDevs — Create Account</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="tw">
+    <div>📞 +1(234)5678-09 &nbsp; ✉️ support@gmail.com</div>
+    <div class="tr">
+      <a href="#">Live Chat</a><span class="sep">|</span>
+      <a href="login.html">Login </a>/<a href="register.html"> Register</a><span class="sep">|</span>
+      <a href="#"><img src="./image/face-book.png"></a><a href="#"><img src="./image/twitter.png"></a><a href="#"><img src="./image/instagram.png"></a><a href="#"><img src="./image/youtube.png"></a>
+    </div>
+    </div>
+  </div>
+</div>
+
+<input type="checkbox" id="nav-chk" aria-hidden="true">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="tw">
+    <a href="index.html" class="logo">B<span>Devs</span></a>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li class="has-drop">
+        <a href="#">Services <span class="arr">▾</span></a>
+        <div class="dropdown">
+          <a href="domain.html"><span class="dd-ic">🔍</span>Domain Search</a>
+          <a href="service.html"><span class="dd-ic">🌐</span>Shared Hosting</a>
+        </div>
+      </li>
+      <li class="has-drop">
+        <a href="#">Shop  <span class="arr">▾</span></a>
+        <div class="dropdown">
+          <a href="shop.html"><span class="dd-ic">🏪</span>Shop Details</a>
+          <a href="server-hardware.html"><span class="dd-ic">🖥️</span>Server Hardware</a>
+          <a href="all-accessories.html"><span class="dd-ic">🔌</span>All Accessories</a>
+        </div>
+      </li>
+      <li class="has-drop">
+        <a href="#">Blog <span class="arr">▾</span></a>
+        <div class="dropdown">
+          <a href="blog-details.html"><span class="dd-ic">📝</span>Blog Details</a>
+          <a href="blog-grid.html"><span class="dd-ic">⏻</span>Tech Insights</a>
+        </div>
+      </li>
+      <li><a href="about-Us.html">About Us</a></li>
+      <li><a href="contact-us.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="register.html" class="btn-nav">Register</a>
+    </div>
+    <label for="nav-chk" class="hamburger" aria-label="Toggle navigation">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </label>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu">
+  <ul>
+    <li><a href="home.html">🏠︎ Home</a></li>
+    <li>
+      <input type="checkbox" id="mob-svc" class="mob-drop-chk">
+      <label for="mob-svc" class="mob-drop-lbl"><span>⚙️ Services</span><span class="mob-arr">▾</span></label>
+      <div class="mob-drop-inner">
+        <a href="domain.html">🔍 Domain Search</a>
+        <a href="service.html">🌐 Shared Hosting</a>
+      </div>
+    </li>
+    <li>
+      <input type="checkbox" id="mob-shop" class="mob-drop-chk">
+      <label for="mob-shop" class="mob-drop-lbl"><span>🏪 Shop</span><span class="mob-arr">▾</span></label>
+      <div class="mob-drop-inner">
+        <a href="shop.html">🏪 Shop Details</a>
+        <a href="server-hardware.html">🖥️ Server Hardware</a>
+        <a href="all-accessories.html">🔌 All Accessories</a>
+      </div>
+    </li>
+    <li>
+      <input type="checkbox" id="mob-blog" class="mob-drop-chk">
+      <label for="mob-blog" class="mob-drop-lbl"><span>📝 Blog</span><span class="mob-arr">▾</span></label>
+      <div class="mob-drop-inner">
+        <a href="blog.html">📝 Blog Details</a>
+        <a href="tech-shight.html">⏻ Tech Insights</a>
+      </div>
+    </li>
+    <li><a href="about-Us.html">👥 About Us</a></li>
+    <li><a href="contact-us.html">📬 Contact</a></li>
+    <div class="mob-divider"></div>
+    <li class="mob-cta-row"><a href="register.html">🚀 CREATE ACCOUNT</a></li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     REGISTER AREA — directly after navbar
+═══════════════════════════════════════════ -->
+<main class="reg-page">
+  <div class="reg-container">
+
+    <!-- ── LEFT PANEL ── -->
+    <div class="rp-left">
+      <div class="rp-ring rp-ring-a"></div>
+      <div class="rp-ring rp-ring-b"></div>
+
+      <!-- Brand -->
+      <a href="index.html" class="rp-brand">B<span>Devs</span></a>
+
+      <!-- Tagline -->
+      <div class="rp-tagline">
+        Start managing your<br><em>hosting, domains</em> &amp; services today.
+      </div>
+
+      <!-- SVG Illustration: User onboarding / account setup -->
+      <div class="rp-illus">
+        <img src="./image/Tech-Insights/register.png" alt="register" class="rp-illus svg">
+      </div>
+
+      <!-- Benefit cards -->
+      <div class="benefit-list">
+        <div class="bc">
+          <div class="bc-ico">
+            <!-- rocket / setup icon -->
+            <svg viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8.5 1.5C8.5 1.5 13.5 2.5 13.5 8C13.5 11 11 13.5 8.5 14.5C6 13.5 3.5 11 3.5 8C3.5 2.5 8.5 1.5 8.5 1.5Z" stroke="#00c9b1" stroke-width="1.4" stroke-linejoin="round"/>
+              <circle cx="8.5" cy="8" r="2.5" stroke="#00c9b1" stroke-width="1.4"/>
+              <path d="M5 14.5L3 16.5M12 14.5L14 16.5" stroke="#00c9b1" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="bc-txt">
+            <h4>Easy Setup</h4>
+            <p>Create your account in a few simple steps.</p>
+          </div>
+        </div>
+        <div class="bc">
+          <div class="bc-ico">
+            <svg viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2.5" width="13" height="9" rx="2" stroke="#00c9b1" stroke-width="1.4"/>
+              <path d="M5.5 14.5H11.5M8.5 11.5V14.5" stroke="#00c9b1" stroke-width="1.4" stroke-linecap="round"/>
+              <rect x="4.5" y="5" width="3" height="2" rx=".8" fill="#00c9b1" opacity=".7"/>
+              <rect x="9.5" y="5" width="3" height="2" rx=".8" fill="#00c9b1" opacity=".7"/>
+            </svg>
+          </div>
+          <div class="bc-txt">
+            <h4>Manage Hosting</h4>
+            <p>Plans, domains, and settings anytime.</p>
+          </div>
+        </div>
+        <div class="bc">
+          <div class="bc-ico">
+            <svg viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8.5 1.5C5.2 1.5 2.5 4.2 2.5 7.5V10C2.5 10.8 3.1 11.5 3.9 11.5H4.7C5 11.5 5.3 11.2 5.3 10.9V8.5C5.3 8.2 5 7.9 4.7 7.9H3.7V7.5C3.7 4.8 5.9 2.7 8.5 2.7C11.1 2.7 13.3 4.8 13.3 7.5H12.3C12 7.5 11.7 7.8 11.7 8.1V10.5C11.7 10.8 12 11.1 12.3 11.1H13.1C13.9 11.1 14.5 10.5 14.5 9.6V7.5C14.5 4.2 11.8 1.5 8.5 1.5Z" stroke="#00c9b1" stroke-width="1.3"/>
+            </svg>
+          </div>
+          <div class="bc-txt">
+            <h4>Reliable Support</h4>
+            <p>Quick technical help whenever needed.</p>
+          </div>
+        </div>
+      </div>
+    </div><!-- /rp-left -->
+
+    <!-- ── RIGHT PANEL (FORM) ── -->
+    <div class="rp-right">
+      <div class="form-head">
+        <h2>Create Your Account</h2>
+        <p>Register to manage hosting services, domains, billing information, and support requests from your personal dashboard.</p>
+      </div>
+
+      <!--
+        ══════════════════════════════════════
+        FUTURE INTEGRATION NOTES:
+        ─ Replace action="#" with registration API endpoint
+          e.g. action="/api/v1/auth/register" method="POST"
+        ══════════════════════════════════════
+      -->
+      <form action="#" method="POST" novalidate autocomplete="on">
+
+        <!-- Full Name + Email -->
+        <div class="f-row">
+          <div class="fg">
+            <label for="fullname">Full Name</label>
+            <div class="fi">
+              <span class="fi-ico">👤</span>
+              <input type="text" id="fullname" name="fullname" placeholder="John Doe" required autocomplete="name">
+            </div>
+          </div>
+          <div class="fg">
+            <label for="email">Email Address</label>
+            <div class="fi">
+              <span class="fi-ico">✉️</span>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="fg">
+          <label for="phone">Phone Number</label>
+          <div class="fi">
+            <span class="fi-ico">📞</span>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567 890" autocomplete="tel">
+          </div>
+        </div>
+
+        <!-- Password + Confirm Password -->
+        <div class="f-row">
+          <div class="fg">
+            <label for="password">Password</label>
+            <div class="fi">
+              <span class="fi-ico">🔒</span>
+              <input type="password" id="password" name="password" placeholder="Create password" required autocomplete="new-password">
+              <button type="button" class="pwd-eye" id="pwdEye1" aria-label="Show password">👁️</button>
+            </div>
+            <!-- Password strength indicator -->
+            <div class="pwd-strength">
+              <div class="pwd-strength-fill" id="pwdBar"></div>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="confirm">Confirm Password</label>
+            <div class="fi">
+              <span class="fi-ico">🔏</span>
+              <input type="password" id="confirm" name="confirm" placeholder="Repeat password" required autocomplete="new-password">
+              <button type="button" class="pwd-eye" id="pwdEye2" aria-label="Show confirm password">👁️</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terms checkbox -->
+        <label class="terms-wrap">
+          <input type="checkbox" name="terms" id="terms" required>
+          <span>I agree to the <a href="#">Terms &amp; Conditions</a> and <a href="#">Privacy Policy</a>.</span>
+        </label>
+
+        <!-- Submit -->
+        <button type="submit" class="btn-go">CREATE ACCOUNT</button>
+
+      </form>
+
+      <!-- Login link -->
+      <div class="login-row">
+        Already have an account? &nbsp;<a href="login.html">LOGIN NOW</a>
+      </div>
+
+      <!-- OR divider -->
+      <div class="or-row"><span>OR SIGN UP WITH</span></div>
+
+      <!-- Social signup buttons — FUTURE: OAuth2 -->
+      <div class="soc-row">
+
+        <a href="#" class="soc-btn" aria-label="Sign up with Google">
+          <div class="soc-ico">
+            <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" width="18" height="18">
+              <path d="M19.6 10.2c0-.7-.06-1.4-.18-2H10v3.8h5.4a4.6 4.6 0 01-2 3.03v2.5h3.24c1.9-1.75 3-4.33 3-7.33z" fill="#4285F4"/>
+              <path d="M10 20c2.7 0 4.96-.9 6.62-2.42l-3.23-2.5c-.9.6-2.04.96-3.39.96-2.6 0-4.8-1.76-5.6-4.12H1.07v2.58A10 10 0 0010 20z" fill="#34A853"/>
+              <path d="M4.4 11.92A6.02 6.02 0 014.1 10c0-.67.11-1.32.3-1.92V5.5H1.07A10 10 0 000 10c0 1.6.38 3.12 1.07 4.5l3.33-2.58z" fill="#FBBC05"/>
+              <path d="M10 3.96c1.47 0 2.78.5 3.82 1.5L16.7 2.6C15 .96 12.72 0 10 0A10 10 0 001.07 5.5l3.33 2.58C5.2 5.72 7.4 3.96 10 3.96z" fill="#EA4335"/>
+            </svg>
+          </div>
+          Google
+        </a>
+
+        <a href="#" class="soc-btn" aria-label="Sign up with GitHub">
+          <div class="soc-ico">
+            <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" width="18" height="18">
+              <path fill-rule="evenodd" d="M10 0C4.477 0 0 4.477 0 10c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V19c0 .27.16.59.67.5C17.14 18.16 20 14.42 20 10A10 10 0 0010 0z" fill="#1a1a5e"/>
+            </svg>
+          </div>
+          GitHub
+        </a>
+
+        <a href="#" class="soc-btn" aria-label="Sign up with LinkedIn">
+          <div class="soc-ico">
+            <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" width="18" height="18">
+              <path d="M16.7 2H3.3C2.6 2 2 2.6 2 3.3v13.4c0 .7.6 1.3 1.3 1.3h13.4c.7 0 1.3-.6 1.3-1.3V3.3c0-.7-.6-1.3-1.3-1.3zM6.4 15.5H4.2V8.1h2.2v7.4zm-1.1-8.4c-.7 0-1.3-.6-1.3-1.3s.6-1.3 1.3-1.3 1.3.6 1.3 1.3-.6 1.3-1.3 1.3zm10.3 8.4h-2.2v-3.6c0-.9 0-2-1.2-2s-1.4.9-1.4 1.9v3.7H8.6V8.1h2.1v1h.03c.3-.6 1-1.2 2.1-1.2 2.3 0 2.7 1.5 2.7 3.4v4.2z" fill="#0A66C2"/>
+            </svg>
+          </div>
+          LinkedIn
+        </a>
+
+      </div><!-- /soc-row -->
+
+      <!-- Security notice -->
+      <div class="sec-notice">
+        <span class="ico">🔐</span>
+        <p>Your personal information is protected using secure encryption standards. We never share your data with third parties.</p>
+      </div>
+
+    </div><!-- /rp-right -->
+  </div><!-- /reg-container -->
+</main>
+
+<!-- COMPACT FOOTER -->
+<footer class="mini-footer">
+  <div class="tw">
+    <div class="mf-copy">© 2025 BDevs Web Hosting &amp; Tech Services</div>
+    <div class="mf-links">
+      <a href="#">Privacy Policy</a>
+      <span class="mf-dot">•</span>
+      <a href="#">Terms &amp; Conditions</a>
+      <span class="mf-dot">•</span>
+      <a href="contact-us.html">Contact Us</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Password eye toggle — field 1 */
+document.getElementById('pwdEye1').addEventListener('click',function(){
+  const p=document.getElementById('password');
+  const show=p.type==='text';
+  p.type=show?'password':'text';
+  this.textContent=show?'👁️':'🙈';
+});
+
+/* Password eye toggle — field 2 */
+document.getElementById('pwdEye2').addEventListener('click',function(){
+  const p=document.getElementById('confirm');
+  const show=p.type==='text';
+  p.type=show?'password':'text';
+  this.textContent=show?'👁️':'🙈';
+});
+
+/* Password strength bar */
+document.getElementById('password').addEventListener('input',function(){
+  const v=this.value;
+  const bar=document.getElementById('pwdBar');
+  let strength=0;
+  if(v.length>=8) strength++;
+  if(/[A-Z]/.test(v)) strength++;
+  if(/[0-9]/.test(v)) strength++;
+  if(/[^A-Za-z0-9]/.test(v)) strength++;
+  const pct=['0%','25%','50%','75%','100%'][strength];
+  const col=['#e5e7eb','#ef4444','#f59e0b','#22c55e','#00c9b1'][strength];
+  bar.style.width=pct;
+  bar.style.background=col;
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

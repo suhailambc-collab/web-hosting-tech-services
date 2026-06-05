@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BDevs — Server Hardware</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="tw">
+    <div>📞 +1(234)5678-09 &nbsp; ✉️ support@gmail.com</div>
+    <div class="tr">
+      <a href="#">Live Chat</a><span class="sep">|</span>
+      <a href="login.html">Login </a>/<a href="register.html"> Register</a><span class="sep">|</span>
+      <a href="#"><img src="./image/face-book.png"></a><a href="#"><img src="./image/twitter.png"></a><a href="#"><img src="./image/instagram.png"></a><a href="#"><img src="./image/youtube.png"></a>
+    </div>
+  </div>
+</div>
+
+<!-- CHECKBOX HACK -->
+<input type="checkbox" id="nav-chk" aria-hidden="true">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="tw">
+    <a href="index.html" class="logo">B<span>Devs</span></a>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li class="has-drop">
+        <a href="#">Services <span class="arr">▾</span></a>
+        <div class="dropdown">
+          <a href="domain.html"><span class="dd-ic">🔍</span>Domain Search</a>
+          <a href="service.html"><span class="dd-ic">🌐</span>Shared Hosting</a>
+        </div>
+      </li>
+      <li class="has-drop">
+        <a href="#" >Shop <span class="arr">▾</span></a>
+        <div class="dropdown">
+          <a href="shop.html"><span class="dd-ic">🏪</span>Shop Details</a>
+          <a href="server-hardware.html"><span class="dd-ic">🖥️</span>Server Hardware</a>
+          <a href="all-accessories.html"><span class="dd-ic">🔌</span>All Accessories</a>
+        </div>
+      </li>
+      <li class="has-drop">
+        <a href="#">Blog <span class="arr">▾</span></a>
+        <div class="dropdown">
+          <a href="blog.html"><span class="dd-ic">📝</span>Blog Details</a>
+          <a href="tech-shight.html"><span class="dd-ic">⏻</span>Tech Insights</a>
+        </div>
+      </li>
+      <li><a href="about-Us.html">About Us</a></li>
+      <li><a href="contact-us.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html">Login </a>/<a href="register.html"> Register</a>
+      <div class="cart">🛒</div>
+    </div>
+    <label for="nav-chk" class="hamburger" aria-label="Toggle navigation">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </label>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu">
+  <ul>
+    <li><a href="home.html">🏠︎ Home</a></li>
+    <li>
+      <input type="checkbox" id="mob-svc" class="mob-drop-chk">
+      <label for="mob-svc" class="mob-drop-lbl"><span>⚙️ Services</span><span class="mob-arr">▾</span></label>
+      <div class="mob-drop-inner">
+        <a href="domain.html">🔍 Domain Search</a>
+        <a href="service.html">🌐 Shared Hosting</a>
+      </div>
+    </li>
+    <li>
+      <input type="checkbox" id="mob-shop" class="mob-drop-chk">
+      <label for="mob-shop" class="mob-drop-lbl"><span>🏪 Shop</span><span class="mob-arr">▾</span></label>
+      <div class="mob-drop-inner">
+        <a href="shop.html">🏪 Shop Details</a>
+        <a href="server-hardware.html" class="active">🖥️ Server Hardware</a>
+        <a href="all-accessories.html">🔌 All Accessories</a>
+      </div>
+    </li>
+    <li>
+      <input type="checkbox" id="mob-blog" class="mob-drop-chk">
+      <label for="mob-blog" class="mob-drop-lbl"><span>📝 Blog</span><span class="mob-arr">▾</span></label>
+      <div class="mob-drop-inner">
+        <a href="blog.html">📝 Blog Details</a>
+        <a href="tech-shight.html">⏻ Tech Insights</a>
+      </div>
+    </li>
+    <li><a href="about-Us.html">👥 About Us</a></li>
+    <li><a href="contact-us.html">📬 Contact</a></li>
+    <div class="mob-divider"></div>
+    <li class="mob-cta-row"><a href="#">GET STARTED →</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-stars" id="stars"></div>
+  <div class="tw">
+    <div class="hero-content">
+      <div class="hero-badge">🖥️ Premium Server Store</div>
+      <h1>SERVER <span>HARDWARE</span></h1>
+      <p>Always explain to you how all this mistaken denouncing pleasure and praising pain <strong>$99.99 only</strong>.</p>
+    </div>
+    <div class="hero-img">
+        <img src="./image/server-hardware.png" alt="server" class="hero-img svg">
+    </div>
+  </div>
+</section>
+
+<!-- SHOP GRID -->
+<section class="shop-sec">
+  <div class="shop-wrap">
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <select class="sort-select">
+        <option>Short by</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Newest First</option>
+        <option>Best Selling</option>
+      </select>
+      <span class="result-count">Showing 1–12 of 42 results</span>
+      <div class="view-icons">
+        <button class="view-btn active" title="Grid view">⊞</button>
+        <button class="view-btn" title="List view">☰</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid">
+
+      <!-- Card 1: Intel Processor -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/intel processor2.png" alt="intel" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">Intel Processor</div><div class="p-card-price">$179.00</div></div>
+      </div>
+      <!-- Card 2: HP Generation CPU -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/HP Generation CPU.png" alt="HP" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">HP Generation CPU</div><div class="p-card-price">$249.00</div></div>
+      </div>
+
+      <!-- Card 3: HIGHLIGHTED — PDF CPR eBook / Featured product -->
+      <div class="p-card highlight">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/E-Book.png" alt="ebook" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">PDF CPR eBook</div><div class="p-card-price">$59.00</div></div>
+      </div>
+
+      <!-- Card 4: Smart CPU -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/smart-CPU.png" alt="cpu" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">Smart CPU</div><div class="p-card-price">$379.00</div></div>
+      </div>
+
+      <!-- Card 5: Intel RAM -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/intel RAM.png" alt="ram" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">Intel RAM</div><div class="p-card-price">$49.00</div></div>
+      </div>
+
+      <!-- Card 6: HP Server C -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/HP server3.png" alt="server" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">HP Server C</div><div class="p-card-price">$249.00</div></div>
+      </div>
+
+      <!-- Card 7: LED Monitor HP -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/Monitor-HP.png" alt="monitor" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">LED Monitor HP</div><div class="p-card-price">$59.00</div></div>
+      </div>
+
+      <!-- Card 8: Modern Sound -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/Modern sound.png" alt="sound" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">Modern Sound</div><div class="p-card-price">$79.00</div></div>
+      </div>
+
+      <!-- Card 9: Intel Processor (row 3) -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/intel processor3.png" alt="intel" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">Intel Processor</div><div class="p-card-price">$179.00</div></div>
+      </div>
+
+      <!-- Card 10: HP Generation CPU (row 3) -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/HP Generation CPU3.png" alt="generation" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">HP Generation CPU</div><div class="p-card-price">$249.00</div></div>
+      </div>
+
+      <!-- Card 11: PDF CPR eBook / Storage box -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/E-Book3.png" alt="ebook" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">PDF CPR eBook</div><div class="p-card-price">$59.00</div></div>
+      </div>
+
+      <!-- Card 12: Smart CPU (row 3) -->
+      <div class="p-card">
+        <div class="p-card-img">
+            <img src="./image/Server-Images/HP Generation CPU2.png" alt="" class="p-card-img">
+          <div class="cart-overlay"><button class="overlay-btn">ADD TO CART</button></div>
+        </div>
+        <div class="p-card-info"><div class="p-card-name">Smart CPU</div><div class="p-card-price">$379.00</div></div>
+      </div>
+
+    </div><!-- /product-grid -->
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <a href="#" class="pg-btn">1</a>
+      <a href="#" class="pg-btn active">2</a>
+      <a href="#" class="pg-btn">3</a>
+      <a href="#" class="pg-btn">4</a>
+      <a href="#" class="pg-btn pg-next">NEXT</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-contact">
+      <div class="ic">📞</div>
+      <div class="info"><small>Phone</small><span>+1(234)5678-09</span></div>
+    </div>
+    <div class="ft-contact">
+      <div class="ic">✉️</div>
+      <div class="info"><small>Email</small><span>support@gmail.com</span></div>
+    </div>
+    <div class="ft-contact">
+      <div class="ic">📍</div>
+      <div class="info"><small>Address</small><span>123 Main road, C Block, USA</span></div>
+    </div>
+  </div>
+  <hr class="ft-div">
+  <div class="ft-mid">
+    <div class="ft-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="service.html">Web Hosting</a></li>
+        <li><a href="service.html">Shared Hosting</a></li>
+        <li><a href="service.html">Reseller Hosting</a></li>
+        <li><a href="service.html">Dedicated Hosting</a></li>
+        <li><a href="service.html">VPS Hosting</a></li>
+        <li><a href="service.html">Cloud Hosting</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Quick Links</h4>
+      <ul>
+    <li><a href="#">Home Page</a></li>
+        <li><a href="home.html">Home Page</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="domain.html">Domain Search</a></li>
+        <li><a href="service.html">Shared Hosting</a></li>
+        <li><a href="shop.html">Shop Details</a></li>
+        <li><a href="server-hardware.html">Server Hardware</a></li>
+        <li><a href="all-accessories.html">All Accessories</a></li>
+        <li><a href="blog.html">Blog Details</a></li>
+        <li><a href="tech-shight.html">Tech Insights</a></li>
+        <li><a href="about-Us.html">About Us</a></li>
+        <li><a href="contact-us.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Newsletter</h4>
+      <p style="font-size:13px;color:#6b7280;margin-bottom:16px;line-height:1.7;">Subscribe to our list to get the updates to your email.</p>
+      <div class="news-form">
+        <input class="news-inp" type="email" placeholder="Enter your email...">
+        <button class="btn-sub">SUBSCRIBE</button>
+      </div>
+    </div>
+  </div>
+  <hr class="ft-div">
+  <div class="ft-bot">
+    <div>
+      <div class="ft-logo">B<span>Devs</span></div>
+      <p class="ft-desc">But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and will give you a complete account of the syste ampound the actual teachings of the truththe maids.</p>
+    </div>
+    <div class="follow">
+      <h4>Follow Us</h4>
+      <div class="social-row">
+          <a class="soc" href="#"><img src="./image/face-book.png"></a>
+          <a class="soc" href="#"><img src="./image/youtube.png"></a>
+          <a class="soc" href="#"><img src="./image/twitter.png"></a>
+          <a class="soc" href="#"><img src="./image/globe.png"></a>
+          <a class="soc" href="#"><img src="./image/google-plus.png"></a>
+          <a class="soc" href="#"><img src="./image/instagram.png"></a>
+      </div>
+    </div>
+  </div>
+  <hr class="ft-div">
+  <div class="ft-final">
+    <div class="ft-copy">2018 Your Company. All Rights Reserved. Designed by BDevs.</div>
+    <div class="pay-icons">
+    <span><img src="./image/payment-card.png"></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Stars */
+(function(){
+  const c=document.getElementById('stars');
+  for(let i=0;i<36;i++){
+    const s=document.createElement('div');s.className='star';
+    const sz=Math.random()*3+1;
+    s.style.cssText=`width:${sz}px;height:${sz}px;top:${Math.random()*100}%;left:${Math.random()*100}%;`;
+    c.appendChild(s);
+  }
+})();
+
+/* View toggle */
+document.querySelectorAll('.view-btn').forEach(btn=>{
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.view-btn').forEach(b=>b.classList.remove('active'));
+    this.classList.add('active');
+  });
+});
+
+/* Pagination */
+document.querySelectorAll('.pg-btn:not(.pg-next)').forEach(btn=>{
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    document.querySelectorAll('.pg-btn:not(.pg-next)').forEach(b=>b.classList.remove('active'));
+    this.classList.add('active');
+  });
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
